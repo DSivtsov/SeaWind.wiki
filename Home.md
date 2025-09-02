@@ -7,5 +7,6 @@
 
 - [О проекте](About)
 - [Meeting Notes](Meeting-Notes)
+- [Ретроспективы&ScrumMasterDuites](https://docs.google.com/spreadsheets/d/1SvkNBEiX19pjgEE0nxgSaxs8QCVFgxx865vfqXJIMmQ/edit?gid=0)( _линк на Google Sheets с правами Edit_)
 
 
