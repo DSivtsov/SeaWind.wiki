@@ -5,8 +5,17 @@
 
 ## 📚 Содержание
 
-- [О проекте](About)
-- [Meeting Notes](Meeting-Notes)
-- [Ретроспективы&ScrumMasterDuites](https://docs.google.com/spreadsheets/d/1SvkNBEiX19pjgEE0nxgSaxs8QCVFgxx865vfqXJIMmQ/edit?gid=0)( _линк на Google Sheets с правами Edit_)
+### 📖 О проекте
+- [О проекте]🚧 *(Draft)*
+- [Vision / Brief](WorkshopCode_Brief_MVP)
 
+### 👥 Работа команды
+- [Meeting Notes](Meeting-Notes)
+- [Ретроспективы & ScrumMasterDuties](https://docs.google.com/spreadsheets/d/1SvkNBEiX19pjgEE0nxgSaxs8QCVFgxx865vfqXJIMmQ/edit?gid=0)  
+- [Team Processes]🚧 *(Draft)*
+- [Onboarding]🚧 *(Draft)*
+
+### 🚀 Планирование
+- [Roadmap & FAQ]🚧 *(Draft)*
+- [Архив]🚧 *(Draft)*
 
