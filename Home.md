@@ -11,8 +11,9 @@
 
 ### 👥 Работа команды
 - [Meeting Notes](Meeting-Notes)
-- [Ретроспективы & ScrumMasterDuties](https://docs.google.com/spreadsheets/d/1SvkNBEiX19pjgEE0nxgSaxs8QCVFgxx865vfqXJIMmQ/edit?gid=0)  
-- [Team Processes]🚧 *(Draft)*
+- [Расписание Ретроспективы & ScrumMasterDuties](https://docs.google.com/spreadsheets/d/1SvkNBEiX19pjgEE0nxgSaxs8QCVFgxx865vfqXJIMmQ/edit?gid=0)  
+- [Scrum Common](ScrumCommonShort)
+- [Scrum WorkshopCode](ScrumWorkshopCode)
 - [Onboarding]🚧 *(Draft)*
 
 ### 🚀 Планирование
