@@ -8,6 +8,7 @@
 ### 📖 О проекте
 - [О проекте]🚧 *(Draft)*
 - [Vision / Brief](WorkshopCode_Brief_MVP)
+- [Product Backlog (EPIC Backlogs)](WorkshopCode_Epics_Backlog)
 
 ### 👥 Работа команды
 - [Meeting Notes](Meeting-Notes)
