@@ -13,8 +13,8 @@
 - [Расписание Ретроспективы & ScrumMasterDuties](https://docs.google.com/spreadsheets/d/1SvkNBEiX19pjgEE0nxgSaxs8QCVFgxx865vfqXJIMmQ/edit?gid=0)  
 - [Scrum Common](ScrumCommonShort)
 - [Scrum WorkshopCode](ScrumWorkshopCode)
-- [Workflow Guides] *(PR / Issue / Branches — WIP)* 🚧 *(Draft)*
-
+- [📌Основной регламент - Workflow Guides](Backlog_Workflow_Guide)
+- [📝"Шпаргалка" - Workflow Guides](Backlog_Workflow_CheatSheet)
 ### 👥 Работа команды
 - [Meeting Notes](Meeting-Notes)
 - [Onboarding]🚧 *(Draft)*
