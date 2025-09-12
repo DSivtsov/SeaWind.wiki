@@ -1,5 +1,7 @@
 ﻿# Meeting Notes — [04.09.2025]
 
+- [Video record](https://drive.google.com/drive/folders/17fgqEm3Tu99YGPkLEmN8RXQdZDo7hwV5?usp=drive_link) 
+
 ## Участники
 
 - [Tatyana Basargina(**TB**)]

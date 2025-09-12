@@ -1,7 +1,7 @@
 # WorkshopCode — Project Brief (MVP)
 **Version:** v6  
 **Date:** 2025-09-10  
-**Status:** In Review  
+**Status:** Approved  
 ---
 
 ## Vision
