@@ -3,18 +3,38 @@
 Добро пожаловать в документацию проекта **WorkshopCode**.  
 Здесь собраны материалы о проекте, процессах и встречах команды.
 
+## 🔑 Ориентиры по разделам
+
+- **📖 Проектная документация** — ключевые материалы по целям, видению, регламентам и артефактам продукта.  
+- **🔄 Организация работы** — правила совместной работы, расписания, регламенты и практические инструкции.  
+- **👥 Работа команды** — записи встреч, материалы для новых участников и командные заметки. 
+
 ## 📚 Содержание
 
-### 📖 Проектная документация
-- [Vision / Brief](WorkshopCode_Brief_MVP)
-- [Product Backlog (EPIC Backlogs)](WorkshopCode_Epics_Backlog)
+### Проектная документация 
+#### Основные документы проекта
+- [Vision / Brief](WorkshopCode_Brief_MVP) - Approved✅
+- [Definition_of_Done (DoD)](DoD) - Draft 📝 
 
-### 🔄 Организация работ
+#### Руководства по рабочим процессам
+- [Git_Workflow_Guide](Git_Workflow_Guide) - Draft 📝 
+- [ENV_Data_Workflow_Guide](Environment_Data_Workflow_Guide) - Draft 📝 
+- [CI_Checks_Guide](CI_Checks_Guide) - Draft 📝 
+
+#### Артефакты продукта
+- [Product Backlog (EPIC Backlogs)](WorkshopCode_Epics_Backlog) In Review 👀
+
+### Организация работ 
+
+#### Общие организационные документы
 - [Расписание Ретроспективы & ScrumMasterDuties](https://docs.google.com/spreadsheets/d/1SvkNBEiX19pjgEE0nxgSaxs8QCVFgxx865vfqXJIMmQ/edit?gid=0)  
 - [Scrum Common](ScrumCommonShort)
-- [Scrum WorkshopCode](ScrumWorkshopCode)
-- [📌Основной регламент - Workflow Guides](Backlog_Workflow_Guide)
-- [📝"Шпаргалка" - Workflow Guides](Backlog_Workflow_CheatSheet)
+- [Scrum WorkshopCode](ScrumWorkshopCode) - Approved✅
+
+#### Структура и правила постановки задач
+- [Workflow Guides - Основной регламент](Backlog_Workflow_Guide) In Review 👀
+- [Workflow Guides - "Шпаргалка"](Backlog_Workflow_CheatSheet) 
+
 ### 👥 Работа команды
 - [Meeting Notes](Meeting-Notes)
 - [Onboarding]🚧 *(Draft)*
