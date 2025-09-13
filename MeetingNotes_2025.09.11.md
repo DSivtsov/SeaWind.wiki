@@ -10,6 +10,7 @@
 - [Oleg Kalashnikov(**OK**)]
 - [Aleksei Opeikin(**AO**)]
 - [Petr Liapidevskiy(**PL**)]
+- [Oleg Filippskii(**OF**)]
 
 ## Обсуждаемые вопросы
 1. "Bried/Vision WorkshopCode (v6)"
