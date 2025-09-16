@@ -1,7 +1,7 @@
 # Git Workflow Guide
-**Version:** v1
+**Version:** v2
 **Date:** 2025-09-12
-**Status:** Draft
+**Status:** In Review
 
 ## 📖 About this document
 
@@ -66,8 +66,10 @@ Backlog — по постановке задач, Git — по процессу 
    *При правильном использовании `develop` (как «общего слепка») конфликтов при выполнении этих команд быть не должно (см. примечания).*
 
 2. Для каждой задачи создавай отдельную новую («пустую») подветку внутри своей личной ветки.
-   Этот шаг выполняется сразу после п. 1:
 
+   📌 Привила наименования См. [Git_Naming_Conventions](Git_Naming_Conventions)
+
+   Этот шаг выполняется сразу после п. 1:
    ```bash
    git checkout -b ivanov/feature-123
    ```
@@ -79,6 +81,8 @@ Backlog — по постановке задач, Git — по процессу 
 *Окружение: DEV (локальная разработка; коммиты, локальные миграции, сиды).*
 
 1. Вноси изменения и фиксируй их коммитами "в ветки соответствующей задачи" с *осмысленными сообщениями по формату* (см. примечания):
+
+   📌 Привила наименования См. [Git_Naming_Conventions](Git_Naming_Conventions)
    ```bash
    git add .
    git commit -m "Fix: добавлен метод регистрации пользователя #123"
@@ -97,6 +101,7 @@ Backlog — по постановке задач, Git — по процессу 
 ## 3. Pull Request в `develop`
 *Окружение: до merge — проверки во **временном окружении CI** (см. примечания); после merge — деплой в TST для интеграционного тестирования и согласования.*
 
+   📌 Привила наименования См. [Git_Naming_Conventions](Git_Naming_Conventions)
 1. Заверши работу над задачей и запушь изменения:
    ```bash
    git push origin ivanov/feature-123
@@ -108,7 +113,7 @@ Backlog — по постановке задач, Git — по процессу 
    - В описании укажи, что сделано, и Acceptance Criteria, как описано в Backlog Workflow Guide.
 
 3. Убедись, что все обязательные проверки CI (build, тесты, анализ, прогон миграций) внутри **временного CI-окружения** завершились успешно.
-   - Подробности см. в [CI_Workflow_Guide.md](CI_Workflow_Guide.md) и [Environment_Data_Workflow_Guide.md](Environment_Data_Workflow_Guide.md).  
+   - Подробности см. [CI_Checks_Guide](CI_Checks_Guide).   и [Environment_Data_Workflow_Guide.md](Environment_Data_Workflow_Guide.md).  
 
 4. Передай Pull Request на ревью текущему ScrumMaster или назначенному эксперту.  
 
@@ -121,7 +126,7 @@ Backlog — по постановке задач, Git — по процессу 
 0. В GitHub UI доступна кнопка **Merge pull request**.  
 1. Merge выполняет текущий ScrumMaster или назначенный эксперт.  
 2. Merge допускается только после успешного прохождения всех обязательных проверок CI  
-   (см. [CI_Workflow_Guide.md](CI_Workflow_Guide.md)).  
+   см. [CI_Checks_Guide](CI_Checks_Guide).   
 3. Рекомендуемый способ мёржа:  
    - **Squash and merge** — для учебного проекта: один PR = один коммит в `develop`.  
 4. После успешного merge ветка задачи (`ivanov/feature-123`) удаляется в GitHub.  
@@ -133,9 +138,11 @@ Backlog — по постановке задач, Git — по процессу 
 0. Перед merge проверяется, что окружение TST обновлено с использованием снапшота PRD (с анонимизацией) и пройдены интеграционные тесты (см. Environment_Data_Workflow_Guide.md).
 1. Merge выполняет текущий ScrumMaster.  
 2. Merge допускается только после успешного прохождения всех обязательных проверок CI на ветке `develop`  
-   (см. [CI_Workflow_Guide.md](CI_Workflow_Guide.md)).  
+   см. [CI_Checks_Guide](CI_Checks_Guide).  
 3. Способ мёржа — **Merge commit** , чтобы сохранялась история релизов.  
 4. После merge создаётся **релизный тег** vX.Y.Z (SemVer):  
+
+   📌 Привила наименования См. [Git_Naming_Conventions](Git_Naming_Conventions)
    ```bash
    git tag -a v1.0.0 -m "Release v1.0.0"
    git push origin v1.0.0
@@ -279,4 +286,5 @@ git merge develop
 ---
 
 ## Change Log
+- v2 (2025-09-15) — добавлены ссылки на Git_Naming_Conventions.md (правила наименований)
 - v1 (2025-09-12) — первоначальная релизная версия

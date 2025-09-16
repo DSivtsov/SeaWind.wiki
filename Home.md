@@ -26,6 +26,7 @@
 
 #### Руководства по рабочим процессам
 - [Git_Workflow_Guide](Git_Workflow_Guide) — 📝 Draft  
+- [Git_Naming_Conventions](Git_Naming_Conventions) — 📝 Draft  
 - [ENV_Data_Workflow_Guide](Environment_Data_Workflow_Guide) — 📝 Draft  
 - [CI_Checks_Guide](CI_Checks_Guide) — 📝 Draft  
 
@@ -45,7 +46,7 @@
 
 ### 👥 Работа команды
 - [Meeting Notes](Meeting-Notes)  
-- [Onboarding] — 🚧 Draft 
+- [Onboarding](WorkshopCode_Onboarding)  
 
 ### 📊 Дополнительные материалы
 - [Схема «Работа с ветками»](Scheme_Branches)
