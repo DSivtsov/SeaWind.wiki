@@ -46,7 +46,8 @@
 
 ### 👥 Работа команды
 - [Meeting Notes](Meeting-Notes)  
-- [Onboarding](WorkshopCode_Onboarding)  
+- [WorkshopCode_Onboarding](WorkshopCode_Onboarding)  
+- [DEV_Environment_Setup](DEV_Environment_Setup)  
 
 ### 📊 Дополнительные материалы
 - [Схема «Работа с ветками»](Scheme_Branches)

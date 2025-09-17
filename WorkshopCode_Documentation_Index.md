@@ -43,6 +43,10 @@
 - **WorkshopCode_Onboarding.md**  
   *Пошаговое введение нового участника (Git, ENV setup, workflows, product artifacts).*  
 
+- **DEV_Environment_Setup.md**  
+  *Документ описывает настройку и проверку локального DEV-окружения для проекта WorkshopCode.*  
+  
+
 ---
 
 ## Change Log
