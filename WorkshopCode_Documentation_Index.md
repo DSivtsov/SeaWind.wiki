@@ -4,7 +4,7 @@
 
 ---
 
-## Core Project Docs
+## Основные документы проекта
 
 1. **WorkshopCode_Brief_MVP.md**  
    *Описание проекта (Vision, Goals, Roles, Core Entities, Out of Scope).*  
@@ -14,23 +14,30 @@
 
 ---
 
-## Workflow Guides
+## Руководства по рабочим процессам
 
-3. **Git_Workflow_Guide.md**  
-   *Правила работы с ветками (main, develop, личные), PR, merge, CI/CD, роли, формат коммитов.*  
+**Основные документы для работы**
+- **Git_Workflow_Guide.md**  
+  *Правила работы с ветками (main, develop, личные), PR, merge, CI/CD, роли, формат коммитов.*  
+- **Git_Naming_Conventions.md**  
+  *Правила именования веток, коммитов и других Git-артефактов.*  
+- **Backlog_Workflow_Guide.md**  
+  *Структура и правила постановки задач (Epic → Story → Task), оформление backlog.*  
 
-4. **ENV_Data_Workflow_Guide.md**  
-   *Описание окружений (DEV, TST, PRD, CI), миграции, синхронизация данных, политики.*  
+**Создание и согласование PR**
+- **Author_PR_Guide.md**  
+  *Регламент для авторов Pull Request (Draft vs Final, действия автора, чек-листы).*  
+- **Reviewer_Guide.md**  
+  *Регламент для ревьюеров Pull Request (уведомления, поиск PR, типы комментариев, запуск локально).*  
 
-5. **Backlog_Workflow_Guide.md**  
-   *Структура и правила постановки задач (Epic → Story → Task), оформление backlog.*  
+**Справочные документы (фикс договорённостей, архитектуры и т.п.)**
+- **CI_Validation_Rules.md**  
+  *Справочник обязательных проверок CI (build, тесты, миграции, артефакты, docker, frontend).*  
+- **Environment_Data_Workflow_Reference.md**  
+  *Справочник по окружениям и данным (DEV, TST, PRD, CI): правила деплоя, миграций и синхронизации данных.*  
 
-6. **CI_Checks_Guide.md**  
-   *Обязательные проверки CI (build, тесты, миграции, артефакты, docker, frontend).*  
 
----
-
-## Product Artifacts
+## Артефакты продукта
 
 - **WorkshopCode_Epics_Backlog.md**  
   *Справочник основных Epics, выделенных из MVP Brief.  
@@ -38,7 +45,7 @@
 
 ---
 
-## Onboarding
+## Введение (онбординг)
 
 - **WorkshopCode_Onboarding.md**  
   *Пошаговое введение нового участника (Git, ENV setup, workflows, product artifacts).*  

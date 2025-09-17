@@ -1,4 +1,4 @@
-# CI Checks Guide
+# CI Validation Rules
 **Version:** v1  
 **Date:** 2025-09-12  
 **Status:** Draft  

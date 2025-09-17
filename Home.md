@@ -25,10 +25,18 @@
 - [Definition_of_Done (DoD)](DoD) — 📝 Draft  
 
 #### Руководства по рабочим процессам
+
+##### Основные документы для работы
 - [Git_Workflow_Guide](Git_Workflow_Guide) — 📝 Draft  
 - [Git_Naming_Conventions](Git_Naming_Conventions) — 📝 Draft  
-- [ENV_Data_Workflow_Guide](Environment_Data_Workflow_Guide) — 📝 Draft  
-- [CI_Checks_Guide](CI_Checks_Guide) — 📝 Draft  
+
+##### Создание и согласование PR
+- [Author_PR_Guide](Author_PR_Guide) — 📝 Draft  
+- [Reviewer_Guide](Reviewer_Guide) — 📝 Draft  
+
+##### Справочные документы
+- [CI_Validation_Rules](CI_Validation_Rules) — 📝 Draft  
+- [Environment_Data_Workflow_Reference](Environment_Data_Workflow_Reference) — 📝 Draft  
 
 #### Артефакты продукта
 - [Product Backlog (EPIC Backlogs)](WorkshopCode_Epics_Backlog) — 👀 In Review  
