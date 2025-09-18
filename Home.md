@@ -5,14 +5,6 @@
 
 ---
 
-## 🔑 Ориентиры по разделам
-
-- **📖 Проектная документация** — ключевые материалы по целям, видению, регламентам и артефактам продукта.  
-- **🔄 Организация работы** — правила совместной работы, расписания, регламенты и практические инструкции.  
-- **👥 Работа команды** — записи встреч, материалы для новых участников и командные заметки.  
-
----
-
 ## 📚 Содержание
 👉 📑 См. [WorkshopCode_Documentation_Index](WorkshopCode_Documentation_Index)  
 (подробные описания всех основных документов)  
@@ -22,7 +14,7 @@
 ### 📖 Проектная документация 
 #### Основные документы проекта
 - [Vision / Brief](WorkshopCode_Brief_MVP) — ✅ Approved  
-- [Definition_of_Done (DoD)](DoD) — 📝 Draft  
+- [Definition_of_Done (DoD)](DoD) — 👀 In Review   
 
 #### Руководства по рабочим процессам
 
@@ -39,7 +31,7 @@
 - [Environment_Data_Workflow_Reference](Environment_Data_Workflow_Reference) — 📝 Draft  
 
 #### Артефакты продукта
-- [Product Backlog (EPIC Backlogs)](WorkshopCode_Epics_Backlog) — 👀 In Review  
+- [Product Backlog (EPIC Backlogs)](WorkshopCode_Epics_Backlog) — ✅ Approved 
 
 ### 🔄 Организация работ 
 
@@ -49,13 +41,13 @@
 - [Scrum WorkshopCode](ScrumWorkshopCode) — ✅ Approved  
 
 #### Структура и правила постановки задач
-- [Workflow Guides — Основной регламент](Backlog_Workflow_Guide) — 👀 In Review  
+- [Workflow Guides — Основной регламент](Backlog_Workflow_Guide) — ✅ Approved   
 - [Workflow Guides — Шпаргалка](Backlog_Workflow_CheatSheet)  
 
 ### 👥 Работа команды
 - [Meeting Notes](Meeting-Notes)  
-- [WorkshopCode_Onboarding](WorkshopCode_Onboarding)  
-- [DEV_Environment_Setup](DEV_Environment_Setup)  
+- [WorkshopCode_Onboarding](WorkshopCode_Onboarding) — 📝 Draft   
+- [DEV_Environment_Setup](DEV_Environment_Setup) — 👀 In Review   
 
 ### 📊 Дополнительные материалы
 - [Схема «Работа с ветками»](Scheme_Branches)

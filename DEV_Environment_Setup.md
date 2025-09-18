@@ -1,8 +1,7 @@
 # DEV Environment Setup Guide
-
 **Version:** v1  
 **Date:** 2025-09-14  
-**Status:** Draft  
+**Status:** In Review
 
 ---
 
@@ -39,7 +38,7 @@
 
 ### Backend
 
-- **.NET SDK 8.x (LTS)** (Windows).  
+- **.NET SDK 8.0.414** (Windows).  
   
   > В WSL SDK не требуется, сборка и запуск выполняются из Docker-контейнеров.  
 
