@@ -117,7 +117,7 @@ Git не позволяет одновременно иметь ветку *ivan
 * Когда задача **полностью готова по Acceptance Criteria**, этот же PR переводится в состояние **Ready for Review**.
 
 ### 3.1 Draft PR (черновик)
-📌 Процедура создаяни и правила описания см. [Git_Naming_Conventions](Git_Naming_Conventions).
+📌 Процедура создания и правила описания см. [Git_Naming_Conventions](Git_Naming_Conventions).
 
 - Открывается сразу после первого осмысленного коммита в ветке задачи.
 - Draft PR фиксируется в GitHub Projects и показывает, что задача находится «в работе».
