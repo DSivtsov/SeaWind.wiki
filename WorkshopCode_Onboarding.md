@@ -39,7 +39,7 @@
 
 ## 🔑 Step 3. Запуск окружения
 
-* [DEV_Environment_Setup](DEV_Environment_Setup.md)  
+* [DEV_Environment_Setup](DEV_Environment_Setup)  
   *Настройка и проверку локального DEV-окружения для проекта WorkshopCode*
 
 * [Project_Run](Project_Run.md)  
