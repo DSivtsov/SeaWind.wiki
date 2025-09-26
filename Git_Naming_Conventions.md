@@ -1,17 +1,13 @@
 # Git Naming Conventions
-**Version:** v3  
-**Date:** 2025-09-19  
+**Version:** v4  
+**Date:** 2025-09-26  
 **Status:** In Review  
 
 ---
 
 ## 📖 About this document
-Документ описывает правила именования веток, коммитов, Pull Request и релизных тегов  
-в проекте **WorkshopCode**. 
-Дополнительно описано создание в GitHub UI Pull Request.
+Документ описывает правила именования веток, коммитов, Pull Request и релизных тегов  в проекте **WorkshopCode**. 
 Является дополнением к [Git_Workflow_Guide.md](Git_Workflow_Guide.md).  
-В случае расхождений **Git_Workflow_Guide.md** имеет приоритет в части процессов,  
-а данный документ — в части соглашений об именовании.
 
 ---
 
@@ -80,18 +76,7 @@ fix #245: исправлена ошибка при сбросе пароля
 
 ## 3. Pull Requests
 При создании PR для подготовки слияния ветки с коммитами в `develop`.
-
-#### Создание Draft PR 
-- открой репозиторий на github → появится подсказка **“compare & pull request”** для твоей ветки → нажми.  
-   или вручную: вкладка **pull requests** → **new pull request**.  
-- вверху выбери:  
-   - **base**: `develop`  
-   - **compare**: `feature/123-register-user`  
-- нажми стрелку у кнопки **create pull request** → выбери **Create Draft Pull Request** (⚠️ важно именно **Draft**).  
-
-#### Создание Final PR (Ready for review)
-- открой **Draft PR** и измените статус из **Draft -> Final**  кнопкой **Convert to Ready for Review**.
-- или создай его с нуля *по аналогии с Draft PR* только выбери **Create Pull Request**.
+Описание создание в PR cм. [Author PR Guide](Author_PR_Guide)
 
 ### 3.1 Описание Draft PR 
 При создании Draft PR, формат описания:
@@ -187,6 +172,7 @@ Acceptance Criteria:
 ---
 
 ## Change Log
+- v4 (2025-09-26) — описание создание в GitHub UI Pull Request перенесено в документе [Author PR Guide](Author_PR_Guide)
 - v3 (2025-09-19) — уточнены формулировки пунктов и форматирование.
 - v2 (2025-09-17) — задан общий стиль заголовков для commits & PR.
 - v1 (2025-09-16) — первоначальная версия документа.
