@@ -10,9 +10,10 @@
 - как настроить уведомления,  
 - как найти PR, ожидающие ревью,  
 - какие действия доступны ревьюеру,  
-- как получить код PR локально и запустить у себя и выполнить необходимые тесты.  
+- как получить код PR локально,
+- как провести тестирование кода перед согласованием.
 
-Освновной документ [Git Workflow Guide](Git_Workflow_Guide).  
+Основной документ [Git Workflow Guide](Git_Workflow_Guide).  
  **Git Workflow Guide** описывает весь процесс разработки, данный гайд только детализирует обязанности и шаги ревьюера PR
 
 ## 1. Notifications
@@ -134,93 +135,14 @@ git checkout pr/123
    - **Show comments in files** → комментарии PR в редакторе.  
    - **Open in browser** → финальное **Approve / Request changes**.  
 
-## 5. Run PR locally after checkout
+## 5. Проверка кода из PR локально после загрузки
+Перед **Approve** необходимо локально **собрать, протестировать и запустить** код PR в конфигурации Release
+по инструкциям из **[WorkshopCode_ProjectRun](WorkshopCode_ProjectRun)** («2. Запуск и тестирование кода с помощью dotnet»).
 
-### Test .NET only (без Docker)
-
-1. **Build (Release)**
-
-    ```bash
-    # перейти в корень локальной копии репозитория SeaWind
-    cd <локальная_копия_репозитория_SeaWind>/
-
-    # восстановить пакеты
-    dotnet restore
-
-    # собрать решение (Release)
-    dotnet build -c Release
-    ```
-
-2. **Запусков тестов (отдельно от запуска)**
-
-    ```bash
-    # прогнать тесты (без пересборки)
-    dotnet test .\tests\backend.tests -c Release --no-build
-    ```
-
-3. **Запусков и проверка через Swagger (отдельно от тестов)**
-
-    ```bash
-    # запустить backend (Release, без пересборки)
-    dotnet run --project .\src\backend -c Release --no-build
-
-    # используйте **Swagger (для проверки API)**
-    https://localhost:5001/swagger/index.html
-    ```
-
-## 6. Frontend (React SPA)
-
-1. **Install dependencies**
-
-  ```bash
-  cd frontend
-  npm install
-  ```
-> Выполняется один раз или при изменении `package.json`.
-
-2. **Run dev server (Vite)**
-
-  ```bash
-  npm run dev
-  ```
-
-3. **Open app in browser**
-   По умолчанию:
-
-  ```
-  http://localhost:5173
-  ```
-
-⚠️ Если порт `5173` занят, Vite автоматически выберет следующий (`5174`, `5175`, …).
-Точный адрес всегда показывается в консоли после запуска `npm run dev`.
-
----
-
-## 7. Docker workflow
-```bash
-docker compose build
-docker compose up
-```
-- Поднимутся все сервисы (API, PostgreSQL, RabbitMQ, Redis, frontend).  
-- Backend: `http://localhost:5000/swagger`  
-- Frontend: `http://localhost:3000`  
-
-## 📝 Примечание: Check build only (CI-like)
-Это минимальный набор шагов, который выполняется автоматически в базовом CI:
-  ```bash
-  dotnet build
-  dotnet test
-  ```
-📌 Ревьюеру выполнять эти команды **не требуется** — они приведены только для информации.
-
----
-
-## Why is that?
-- **`gh pr checkout`** → самый простой и универсальный способ: ветка уже локально и активна.  
-- **Draft PR** экономит внимание: уведомления приходят только когда код готов к ревью.  
-- **Run PR locally** показывает, работает ли код реально, а не только в CI.  
-- **Review-requested фильтр** гарантирует, что свои PR не потеряются среди чужих.  
-- В Visual Studio можно видеть комментарии прямо в коде, но формальное **Approve / Request changes** делать на GitHub.  
+**Checklist**
+* [ ] **Сборка проекта (Release)**
+* [ ] **Запуск тестов**
+* [ ] **Запуск проекта и тестирование API backend через Swagger**
 
 ---
 

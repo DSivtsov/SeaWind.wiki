@@ -1,64 +1,66 @@
 # WorkshopCode — Onboarding Guide
 
-**Version:** v1  
-**Date:** 2025-09-14  
-**Status:** Draft  
+**Version:** v2  
+**Date:** 2025-09-26  
+**Status:** In Review  
 
 ---
 
-## 🎯 Purpose
+## 📖 About this document
 
-Документ служит инструментом для актуализации, фокусировки и расстановки приоритетов в работе команды WorkshopCode.
-Также документ предназначен для быстрого ввода нового участника команды WorkshopCode.
-Он указывает минимальный набор шагов и ссылок на основные документы, необходимые для старта работы.
+Помочь быстро стартовать в WorkshopCode и проверить, что всё работает.
+Здесь только необходимое: что установить, как клонировать репозиторий, как собрать и запустить тесты/backend, и где найти ключевые документы для работы.
 
-## 🔑 Step 1. Понять проект и его продуктовую структуру
+## 1. Краткое описание проекта
 
-Прочти краткое описание проекта:
-* [WorkshopCode_Brief_MVP](WorkshopCode_Brief_MVP)
-  *Зачем проект, его цели, роли пользователей и базовые функции.*
+* [WorkshopCode_Brief_MVP](WorkshopCode_Brief_MVP)  
+  *Vision Brief — краткое ТЗ: зачем проект, цели, роли пользователей и основные функции.*
 
-Документы Product Artifacts (артефакты продукта) фиксируют, что мы строим:
-* [WorkshopCode_Epics_Backlog](WorkshopCode_Epics_Backlog)
-  *Справочник основных Epics, выделенных из MVP Brief. Используется как база для User Stories и Tasks.*
+Документы (артефакты продукта) фиксируют, что мы строим:
+* [WorkshopCode_Epics_Backlog](WorkshopCode_Epics_Backlog)  
+  *Product Backlog — группировка основной функциональности по эпикам (EPIC Backlog) на основе Vision Brief; документ не обновляется автоматически.*
 
-## 🔑 Step 2. Понять, как мы работаем
+##  2. Основные правила работы с кодом и задачами:
 
-Изучи правила работы с кодом и задачами:
+* [Git_Workflow_Guide](Git_Workflow_Guide)  
+  *Как работать с ветками, делать Pull Request и выполнять merge.*
 
-* [Git_Workflow_Guide](Git_Workflow_Guide)
-  *Как работать с ветками, делать Pull Request, CI/CD, ревью.*
-* [Git_Naming_Conventions](Git_Naming_Conventions)
-  *Документ описывает правила именования веток, коммитов, Pull Request и релизных тегов.*
-* [Definition_of_Done](Definition_of_Done)
-*Определяет, когда задача может считаться завершённой, и фиксирует обязательные шаги её выполнения.*
+* [Git_Naming_Conventions](Git_Naming_Conventions)  
+  *Правила именования веток, коммитов, PR и релизных тегов.*
 
-Мы работаем по простой цепочке:
-**Task → Branch → PR → CI → Merge develop → CD TST → Release → CD PRD**.
+* [Backlog_Workflow_Guide](Backlog_Workflow_Guide)  
+  *Правила постановки задач и работы с Issues (Epic → Story → Task).*
+
+Краткая схема организации разработки:
+```
+Epic → User Story → Task → Branch Task → PR → develop → main
+DEV -> TST -> PROD
+```
 Подробно см. [Схема «От задачи до продакшена (Task → PRD)»](Scheme_Task_to_PRD).  
 
-## 🔑 Step 3. Запуск окружения
+## 3. Запуск DEV окружения
 
 * [DEV_Environment_Setup](DEV_Environment_Setup)  
-  *Настройка и проверку локального DEV-окружения для проекта WorkshopCode*
+  *Настройка и проверка локального DEV-окружения для проекта WorkshopCode.*
 
-* [Project_Run](Project_Run.md)  
-  *Клонирование проекта, запуск backend и frontend, итоговая проверка.*
+* [WorkshopCode_ProjectRun](WorkshopCode_ProjectRun)  
+  *Клонирование проекта, запуск и выполнение тестов проекта.*
 
 
-## 🔑 Step 4. Работа с Backlog (обязателен для текущего ScrumMaster)
+## ✅ Что нужно делать
 
-* [Backlog_Workflow_Guide](Backlog_Workflow_Guide)
-  *Структура и правила постановки задач (Epic → Story → Task), оформление backlog.*
+**В качестве разработчика**
+- Настрой локальное DEV-окружение.
+- Прими участие в разработке и согласовании назначенной на тебя Task (Epic → Story → Task).
+- Создай ветку под Task в соответствии с правилами.
+- Работай над задачей → открой PR → получи Approve.
 
-## ✅ Next Steps
+**В качестве Reviewer**
+- Проведи проверку и согласование PR.
 
-1. Настрой окружение DEV у себя локально.
-2. Возьми назначенную на тебя Task из Backlog.
-3. Создай ветку по правилам Git Workflow.
-4. Работай над задачей → открой PR → дождись CI и ревью.
-5. После merge код автоматически окажется в TST.
+**В качестве ScrumMaster**
+- Осуществи выпуск релиза в main и CD: DEV → TST → PRD.
 
 ## Change Log
-
-* v1 (2025-09-14) — initial draft onboarding guide.
+* v1 (2025-09-26) — добавлен ссылка на WorkshopCode_ProjectRun и изменено форматирование, "Что нужно делать" а также About this document
+* v1 (2025-09-14) — draft 

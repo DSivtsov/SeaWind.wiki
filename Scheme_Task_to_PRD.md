@@ -29,8 +29,3 @@
     *   миграции,
     *   деплой артефакта,
     *   health-check.
-
-* * *
-
-👉 Получается цепочка:  
-**Task → Branch → PR → CI → Merge develop → CD TST → Release → CD PRD**.

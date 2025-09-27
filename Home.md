@@ -14,17 +14,17 @@
 ### 📖 Проектная документация 
 #### Основные документы проекта
 - [Vision / Brief](WorkshopCode_Brief_MVP) — ✅ Approved  
-- [Definition_of_Done (DoD)](DoD) — 👀 In Review   
+- [Definition_of_Done (DoD)](DoD) — ✅ Approved  
 
 #### Руководства по рабочим процессам
 
 ##### Основные документы для работы
-- [Git_Workflow_Guide](Git_Workflow_Guide) — 📝 Draft  
-- [Git_Naming_Conventions](Git_Naming_Conventions) — 📝 Draft  
+- [Git_Workflow_Guide](Git_Workflow_Guide) — 👀 In Review   
+- [Git_Naming_Conventions](Git_Naming_Conventions) — 👀 In Review  
 
 ##### Создание и согласование PR
-- [Author_PR_Guide](Author_PR_Guide) — 📝 Draft  
-- [Reviewer_Guide](Reviewer_Guide) — 📝 Draft  
+- [Author_PR_Guide](Author_PR_Guide) — 👀 In Review  
+- [Reviewer_Guide](Reviewer_Guide) — 👀 In Review 
 
 ##### Справочные документы
 - [CI_Validation_Rules](CI_Validation_Rules) — 📝 Draft  
@@ -46,8 +46,9 @@
 
 ### 👥 Работа команды
 - [Meeting Notes](Meeting-Notes)  
-- [WorkshopCode_Onboarding](WorkshopCode_Onboarding) — 📝 Draft   
-- [DEV_Environment_Setup](DEV_Environment_Setup) — 👀 In Review   
+- ⭐ [WorkshopCode_Onboarding](WorkshopCode_Onboarding) — 👀 In Review   
+- [DEV_Environment_Setup](DEV_Environment_Setup) — 👀 In Review
+- 🆕 [WorkshopCode_ProjectRun](WorkshopCode_ProjectRun) — 👀 In Review
 
 ### 📊 Дополнительные материалы
 - [Схема «Работа с ветками»](Scheme_Branches)
