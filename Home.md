@@ -41,8 +41,8 @@
 - [Scrum WorkshopCode](ScrumWorkshopCode) — ✅ Approved  
 
 #### Структура и правила постановки задач
-- [Workflow Guides — Основной регламент](Backlog_Workflow_Guide) — ✅ Approved   
-- [Workflow Guides — Шпаргалка](Backlog_Workflow_CheatSheet)  
+- [Backlog Workflow Guides — Основной регламент](Backlog_Workflow_Guide) — ✅ Approved   
+- [Backlog Workflow Guides — Шпаргалка](Backlog_Workflow_CheatSheet)  
 
 ### 👥 Работа команды
 - [Meeting Notes](Meeting-Notes)  
