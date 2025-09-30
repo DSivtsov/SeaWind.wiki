@@ -1,7 +1,7 @@
 # WorkshopCode Project Run Guide
 
-**Version:** v2 
-**Date:** 2025-09-26  
+**Version:** v3 
+**Date:** 2025-09-30  
 **Status:** In Review  
 
 ## 📖 About this document
@@ -43,11 +43,14 @@ cd SeaWind
 # перейти в корень локальной копии репозитория SeaWind
 cd <локальная_копия_репозитория_SeaWind>/
 
+# создать чистое окружение Release
+dotnet clean -c Release
+
 # восстановить пакеты
 dotnet restore
 
 # собрать решение (Release)
-dotnet build -c Release
+dotnet build -c Release --no-restore -warnaserror
 ```
 
 ### Запусков тестов
@@ -55,7 +58,7 @@ dotnet build -c Release
 Локально для предварительного тестирования и отладки можно запускать с помощью IDE VS (`Test Explorer`).
 ```bash
 # прогнать тесты (без пересборки)
-dotnet test .\tests\backend.tests -c Release --no-build
+dotnet test -c Release --no-build
 ```
 
 ### Запуск проекта и тестирование API backend через Swagger
@@ -77,5 +80,6 @@ https://localhost:5001/swagger/index.html
 ---
 
 ## Change Log
+- v3 (2025-09-30) — синхронизация команд запуска с командами проверки в CI ENV
 - v2 (2025-09-26) — актулизация в соответствие с текущим состоянием проекта (backend,backend.test,run with Swagger)
 - v1 (2025-09-14) — первый вариант Project Run Guide (выделено из DEV_Environment_Setup).
