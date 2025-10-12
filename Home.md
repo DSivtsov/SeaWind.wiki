@@ -9,6 +9,8 @@
 👉 📑 См. [WorkshopCode_Documentation_Index](WorkshopCode_Documentation_Index)  
 (подробные описания всех основных документов)  
 
+- [Clean Architecture (без Domain) — Wiki Index](Clean_Wiki_Index)
+- [List of Meeting Notes — Index](Meeting-Notes)  
 ---
 
 ### 📖 Проектная документация 
@@ -45,7 +47,6 @@
 - [Backlog Workflow Guides — Шпаргалка](Backlog_Workflow_CheatSheet)  
 
 ### 👥 Работа команды
-- [Meeting Notes](Meeting-Notes)  
 - ⭐ [WorkshopCode_Onboarding](WorkshopCode_Onboarding) — 👀 In Review   
 - [DEV_Environment_Setup](DEV_Environment_Setup) — 👀 In Review
 - 🆕 [WorkshopCode_ProjectRun](WorkshopCode_ProjectRun) — 👀 In Review
