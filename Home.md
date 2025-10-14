@@ -11,7 +11,10 @@
 
 - [Clean Architecture (без Domain) — Wiki Index](Clean_Wiki_Index)
 - [List of Meeting Notes — Index](Meeting-Notes)  
----
+
+### Архитектура и разработка
+👉 📑 [Реализация User Story в архитектуре *Clean w/o Domain*](CleanDevelopment_index)  
+(стратегия разработки, структура тестов, использование stubs и примеры на US2-1)
 
 ### 📖 Проектная документация 
 #### Основные документы проекта
