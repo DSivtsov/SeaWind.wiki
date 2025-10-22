@@ -1,0 +1,20 @@
+## ⚙️ Справочные документы
+
+### ⚙️ CI/CD и окружения
+
+| Документ | Описание |
+|-----------|-----------|
+| [CI_Validation_Rules](CI_Validation_Rules) | Справочник обязательных проверок CI: build, тесты, миграции, артефакты, docker, frontend. |
+| [Environment_Data_Workflow_Reference](Environment_Data_Workflow_Reference) | Справочник по окружениям (DEV, TST, PRD, CI): деплой, миграции и синхронизация данных. |
+
+---
+
+### 🔐 Аутентификация и авторизация (ASP.NET Identity + JWT)
+
+| Документ | Описание |
+|-----------|-----------|
+| [Use Identity & JWT](Use%20Identity%20%26%20JWT) | Обзор совместной работы ASP.NET Identity и JWT: механизм claims, маппинг, совместимость, различия между вариантами реализации (Identity + JWT / чистый JWT / cookies). |
+| [How works JWT Bearer + Identity](How%20works%20JWT%20Bearer%20%2B%20Identity) | Пошаговое объяснение принципа работы схемы Bearer Authentication с ASP.NET Identity: выдача токена, проверка подписи, использование `ClaimsPrincipal` и взаимодействие Middleware. |
+
+---
+
