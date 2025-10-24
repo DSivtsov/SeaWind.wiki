@@ -14,6 +14,7 @@
 - [09.10.2025](MeetingNotes_2025.10.09)
 - [16.10.2025](MeetingNotes_2025.10.16)
 - [21.10.2025](MeetingNotes_2025.10.21) Tuesday
+- [23.10.2025](MeetingNotes_2025.10.23) Thursday
 
 ## Ретроспективы
 [Расписание Ретроспективы & ScrumMasters](https://docs.google.com/spreadsheets/d/1SvkNBEiX19pjgEE0nxgSaxs8QCVFgxx865vfqXJIMmQ/edit?gid=0) — Таблица с расписанием ретроспектив и Scrum-мастера.
