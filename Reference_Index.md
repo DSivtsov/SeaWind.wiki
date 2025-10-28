@@ -18,3 +18,9 @@
 
 ---
 
+### ⚠️ Исключения и обработка ошибок
+
+| Документ | Описание |
+|-----------|-----------|
+| [ExceptionHandling](Exception_handling) | Справочник по централизованной обработке ошибок (ProblemDetails, ExceptionFilter, JWT events, ModelState). |
+
