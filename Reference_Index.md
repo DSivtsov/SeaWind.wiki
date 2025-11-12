@@ -9,6 +9,14 @@
 
 ---
 
+### 🌱 Seeding Data
+
+| Документ | Описание |
+|-----------|-----------|
+| [SeedingOrganization](SeedingOrganization) | Общие подходы к организации сидирования (Seeding Data): DAG-модель, уровни зависимостей, порядок и фазы заполнения таблиц. |
+
+---
+
 ### 🔐 Аутентификация и авторизация (ASP.NET Identity + JWT)
 
 | Документ | Описание |
@@ -23,4 +31,3 @@
 | Документ | Описание |
 |-----------|-----------|
 | [ExceptionHandling](Exception_handling) | Справочник по централизованной обработке ошибок (ProblemDetails, ExceptionFilter, JWT events, ModelState). |
-
