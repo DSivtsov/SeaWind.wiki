@@ -31,3 +31,11 @@
 | Документ | Описание |
 |-----------|-----------|
 | [ExceptionHandling](Exception_handling) | Справочник по централизованной обработке ошибок (ProblemDetails, ExceptionFilter, JWT events, ModelState). |
+
+---
+
+### 🧪 Тестирование (Testing)
+
+| Документ | Описание |
+|-----------|-----------|
+| [Creation_Testing_Notes](Creation_Testing_Notes) | Информационные заметки о тестировании: роль тестов, практический подход, применение TDD и реальные отраслевые практики. |
