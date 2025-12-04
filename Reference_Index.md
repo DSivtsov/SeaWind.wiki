@@ -6,6 +6,8 @@
 |-----------|-----------|
 | [CI_Validation_Rules](CI_Validation_Rules) | Справочник обязательных проверок CI: build, тесты, миграции, артефакты, docker, frontend. |
 | [Environment_Data_Workflow_Reference](Environment_Data_Workflow_Reference) | Справочник по окружениям (DEV, TST, PRD, CI): деплой, миграции и синхронизация данных. |
+| [ENV: DEV / TST и использование CI/CD](env-dev-tst-ci-cd) | Детальное описание окружений DEV и TST, роли CI и CD, логики деплоя и поведения системы при отсутствии TST. |
+
 
 ---
 
