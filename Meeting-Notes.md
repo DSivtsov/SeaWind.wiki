@@ -23,6 +23,7 @@
 - [09.12.2025](MeetingNotes_2025.12.09) Tuesday
 - [16.12.2025](MeetingNotes_2025.12.16) Tuesday
 - [23.12.2025](MeetingNotes_2025.12.23) Tuesday
+- [20.01.2026](MeetingNotes_2026.01.20) Tuesday
 
 ## Ретроспективы
 [Расписание Ретроспективы & ScrumMasters](https://docs.google.com/spreadsheets/d/1SvkNBEiX19pjgEE0nxgSaxs8QCVFgxx865vfqXJIMmQ/edit?gid=0) — Таблица с расписанием ретроспектив и Scrum-мастера.
